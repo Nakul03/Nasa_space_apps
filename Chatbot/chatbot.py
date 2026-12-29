@@ -1,14 +1,6 @@
 # chatbot.py
 import os
 import google.generativeai as genai
-# chatbot.py
-import google.generativeai as genai
-
-API_KEY = ""; // Add your own API key
-
-genai.configure(api_key=API_KEY)
-
-# ... rest of the code ...
 
 
 # It's better to load the API key from environment variables for security

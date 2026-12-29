@@ -1,10 +1,8 @@
 import os
 import google.generativeai as genai
 
-#genai.configure(api_key=os.environ("AIzaSyDf5H-sJw3lNiqEHch6tsKfBIp7DwKRlTY"))
-#genai.configure(api_key=os.environ.get('AIzaSyDwiOMeuR7aVmgURFgrWi8Qy49VFV5GhgI'))
 
-genai.configure(api_key="AIzaSyDwiOMeuR7aVmgURFgrWi8Qy49VFV5GhgI")
+genai.configure(api_key=os.environ["GENAI_API_KEY"])
 
 # Create the model
 generation_config = {

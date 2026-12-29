@@ -1,4 +1,5 @@
 from flask import Flask, request, jsonify, render_template
+import os
 import pandas as pd
 import numpy as np
 import requests
@@ -48,7 +49,7 @@ def index():
 def plume_alert():
     data = request.json
     city_name = data.get("city")
-    api_key = ''  # Default API key for OpenWeatherMap take and add 
+    api_key = os.environ["OPENWEATHER_API_KEY"]
 
     latitude, longitude = get_coordinates(city_name, api_key)
     if latitude is None or longitude is None:
