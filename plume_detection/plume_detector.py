@@ -54,11 +54,12 @@ def get_location():
     print(f"Error getting location: {e}")
   return None
 
+import os
 import datetime as dt
 import requests
 
 BASE_URL = "http://api.openweathermap.org/data/2.5/weather?"
-API_KEY = 'acd476291ae29843ed1b64695aebaecc'
+API_KEY = os.environ["OPENWEATHER_API_KEY"]
 CITY = str(input("Enter the city name:")).upper()
 print(CITY)
 
